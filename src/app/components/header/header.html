@@ -1,0 +1,17 @@
+<header class = "app-header">
+    <div class = "search-wrapper">
+        <input type="text" 
+            placeholder="Search..." 
+            [(ngModel)]="searchTerm"
+            (keydown.enter)="onSearchSubmit()"
+            />   
+    </div>
+
+    <div>
+        <button class="refresh" (click)="refreshContacts()">Refresh</button>
+    </div>
+    <div>
+        <button class="add-button" (click)="addContact()">Add Contact</button>
+    </div>
+
+</header>
